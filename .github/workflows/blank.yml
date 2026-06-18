@@ -1,0 +1,6 @@
+cd LanchApp
+git init
+git add .
+git commit -m "Lanch App inicial"
+git remote add origin https://github.com/TU_USUARIO/lanch-app.git
+git push -u origin main
